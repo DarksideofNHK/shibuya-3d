@@ -1,0 +1,113 @@
+[
+ {
+  "n": "h01_nhk",
+  "goto": "NHK放送センター"
+ },
+ {
+  "n": "h02_tower_front",
+  "goto": "塔の正面"
+ },
+ {
+  "n": "h03_tower_top",
+  "goto": "塔の上から"
+ },
+ {
+  "n": "h04_hall",
+  "goto": "NHKホールとケヤキ並木"
+ },
+ {
+  "n": "h05_yoyogi",
+  "goto": "代々木公園"
+ },
+ {
+  "n": "h06_koendori",
+  "goto": "公園通りの坂"
+ },
+ {
+  "n": "h07_scramble_top",
+  "goto": "スクランブル交差点・真上"
+ },
+ {
+  "n": "h08_scramble_eye",
+  "goto": "スクランブル交差点・目線"
+ },
+ {
+  "n": "h09_sq_roof",
+  "goto": "渋谷スクランブルスクエア屋上"
+ },
+ {
+  "n": "h10_nhk_eve",
+  "goto": "NHK放送センター",
+  "tod": 18
+ },
+ {
+  "n": "h11_sq_night",
+  "goto": "渋谷スクランブルスクエア屋上",
+  "tod": 21
+ },
+ {
+  "n": "v01_tower",
+  "vert": true,
+  "goto": "塔の正面"
+ },
+ {
+  "n": "v02_koendori_eve",
+  "vert": true,
+  "goto": "公園通りの坂",
+  "tod": 17.5
+ },
+ {
+  "n": "v03_scramble_night",
+  "vert": true,
+  "goto": "スクランブル交差点・目線",
+  "tod": 21
+ },
+ {
+  "n": "q_a",
+  "view": {
+   "x": -26,
+   "y": 84,
+   "z": 13.5,
+   "yaw": 1.98,
+   "pitch": 0.12,
+   "fov": 52,
+   "tod": 14
+  }
+ },
+ {
+  "n": "h_se",
+  "view": {
+   "x": 97,
+   "y": -52,
+   "z": 21,
+   "yaw": 2.2194,
+   "pitch": 0.0578,
+   "fov": 44,
+   "tod": 13
+  }
+ },
+ {
+  "n": "h_sw",
+  "view": {
+   "x": 10,
+   "y": -38,
+   "z": 19,
+   "yaw": 1.0913,
+   "pitch": 0.141,
+   "fov": 52,
+   "tod": 13
+  }
+ },
+ {
+  "n": "h_gate",
+  "view": {
+   "x": 3,
+   "y": -21,
+   "z": 14.5,
+   "yaw": 1.2598,
+   "pitch": 0.2577,
+   "fov": 62,
+   "tod": 13
+  }
+ }
+]

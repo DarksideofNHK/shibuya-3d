@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SHIBUYA / 渋谷撮影室</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}
+</script>
+</head>
+<body>
+<div id="loading">渋谷の地形と建物を読み込み中…</div>
+<canvas id="stage"></canvas>
+<div id="frame" hidden><div id="grid" hidden></div><div id="safe" hidden></div></div>
+<aside class="glass ui">
+<header><b><i></i> SHIBUYA</b><span id="clock"></span><button id="fold" title="パネルを開閉">−</button></header>
+<section>
+<select id="place" aria-label="行き先"></select>
+<div class="row"><button id="drone" class="on">ドローン</button><button id="walk">歩く</button><button id="orbit">周回</button></div>
+<div class="row"><span>☼</span><input id="tod" aria-label="時刻" type="range" min="0" max="24" step=".01"><span>☽</span></div>
+<div class="row"><select id="weather" aria-label="天気"><option value="clear">晴れ</option><option value="cloudy">曇り</option><option value="rain">雨</option><option value="storm">雷雨</option></select>
+<select id="quality" aria-label="画質"><option value="high">高画質</option><option value="low">低画質</option></select></div>
+<div class="row"><button id="pause">Ⅱ　街を止める</button><button id="metro">地下鉄</button></div>
+<details id="lens"><summary>レンズと構図 <span id="mm"></span></summary>
+<label>焦点距離<input type="range" id="focal" min="14" max="135" step=".1"></label>
+<label>ロール<input id="roll" type="range" min="-180" max="180" step=".1"><output id="deg"></output></label>
+<div class="row"><label><input type="checkbox" id="third">三分割</label><label><input type="checkbox" id="shorts">字幕目安</label></div>
+</details>
+<details id="route"><summary>カメラ経路 <span id="count">0 点</span></summary>
+<div class="row"><button id="record">＋ 記録</button><button id="undo">戻す</button><button id="play">再生</button></div>
+<div class="row"><label>秒数<input type="number" id="seconds" min=".1" max="3600" value="12" step=".1"></label>
+<label>倍速<input type="number" id="rate" min=".05" max="10" value="1" step=".05"></label></div>
+<div class="row"><button id="save">JSON 保存</button><button id="load">読込</button><input hidden type="file" accept=".json" id="file"></div>
+</details>
+<div class="row"><select id="size" aria-label="撮影サイズ">
+<option value="auto">画面に合わせる</option><option value="1920x1080">横 1920 × 1080</option><option value="3840x2160">横 3840 × 2160</option><option value="1080x1920">縦 1080 × 1920</option><option value="1920x1920">正方形 1920²</option>
+</select><button id="png" class="accent">↓ PNG</button></div>
+<button id="shoot">撮影モード　 F</button>
+<button id="link">この画のリンクをコピー</button>
+</section>
+</aside>
+<div class="ui glass" id="hint">ドラッグで視点移動　 WASD 移動　 E / Q 上下　 Shift 加速<br>ホイール 速度　 クリック 建物情報　 F 表示切替　 P 保存</div>
+<div class="ui glass" id="tag" hidden></div>
+<canvas class="ui glass" id="map" width="320" height="320"></canvas>
+<footer class="ui">地図データ © OpenStreetMap contributors／標高：国土地理院／建物高さ：国土交通省 PLATEAU ほか</footer>
+<div id="message" class="ui glass" hidden></div>
+<script type="module" src="main.js"></script>
+</body></html>
